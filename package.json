@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@cowprotocol/contracts": "^1.7.0",
-    "@cowprotocol/cow-sdk": "^5.10.0-RC.2",
+    "@cowprotocol/cow-sdk": "^10.0.1",
     "@safe-global/protocol-kit": "^5.2.0",
     "@safe-global/safe-deployments": "^1.37.24",
     "@safe-global/safe-modules-deployments": "^2.2.4",
